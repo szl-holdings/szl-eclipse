@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "szl-eclipse"
-version = "0.2.2"
+version = "0.2.3"
 description = "Mutation-testing for receipt verifiers - who verifies the verifier"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -21,6 +21,8 @@ Homepage = "https://github.com/szl-holdings/szl-eclipse"
 Source = "https://github.com/szl-holdings/szl-eclipse"
 Issues = "https://github.com/szl-holdings/szl-eclipse/issues"
 Changelog = "https://github.com/szl-holdings/szl-eclipse/releases"
+Hugging Face = "https://huggingface.co/SZLHOLDINGS"
+
 
 [tool.setuptools.packages.find]
 where = ["src"]
