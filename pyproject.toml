@@ -21,7 +21,7 @@ Homepage = "https://github.com/szl-holdings/szl-eclipse"
 Source = "https://github.com/szl-holdings/szl-eclipse"
 Issues = "https://github.com/szl-holdings/szl-eclipse/issues"
 Changelog = "https://github.com/szl-holdings/szl-eclipse/releases"
-Hugging Face = "https://huggingface.co/SZLHOLDINGS"
+"Hugging Face" = "https://huggingface.co/SZLHOLDINGS"
 
 
 [tool.setuptools.packages.find]
