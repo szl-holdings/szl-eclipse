@@ -15,6 +15,10 @@
 
 [![PyPI](https://img.shields.io/pypi/v/szl-eclipse)](https://pypi.org/project/szl-eclipse/) [![Python](https://img.shields.io/pypi/pyversions/szl-eclipse)](https://pypi.org/project/szl-eclipse/) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/szl-holdings/szl-eclipse/badge)](https://scorecard.dev/viewer/?uri=github.com/szl-holdings/szl-eclipse)
 
+## Scope and data boundary
+
+The reports are explicitly `LOCAL_FIXTURE_VERIFIER_CONTROLS`, not retrieval, model-accuracy, or production-performance measurements. The excerpt does not state whether the repository is non-clinical or synthetic-only, or whether it prohibits PHI or patient data; these properties are UNKNOWN.
+
 ## Native plane verifier controls (v0.2)
 
 The default in-memory fixture schema is not the native plane file schema.
@@ -92,6 +96,15 @@ without retaining callback exception messages.
 - BLIND-SPOT names what slipped; there is no partial credit.
 - The report's receipt is deterministic: same harness, same mutations, same hash.
 - Python 3.11+, standard library only.
+
+## What this is NOT
+
+- These controls are not retrieval, model-accuracy, or production-performance measurements.
+- A valid hash is integrity evidence, not signer identity or independent attestation.
+- The default in-memory fixture schema is not the native plane file schema; the adapter writes the exact native JSON fields to temporary files and never repairs or re-hashes a mutation.
+- A native positive control must be accepted before a sensitivity score can be produced; universal rejection yields `INVALID-BASELINE`, and a crashing verifier yields `ERROR`, not a perfect score.
+- Mutating a chain without re-hashing always breaks the chain; within-tolerance drift (`ALLOW-ONLY-WITHIN-TOLERANCE`) applies only to honestly re-hashed chains.
+- The comparator requires at least one shared numeric metric before reporting consistency; matching lane names alone are not evidence of a comparison.
 
 ## License
 
